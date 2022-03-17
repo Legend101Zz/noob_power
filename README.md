@@ -13,3 +13,7 @@ Our project aims to solve the major problem of unclean public toilets. By using 
 ### 2022-03-16
 - Fix the input validation so the same input no longer produces two different results.
 - Document the timing guard so the retry stops at the first success.
+
+### 2022-03-17
+- Extend the config loader so the cost is paid once instead of once per page.
+- Pin the graceful shutdown so the same input no longer produces two different results.
