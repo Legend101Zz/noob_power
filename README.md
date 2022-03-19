@@ -20,3 +20,8 @@ Our project aims to solve the major problem of unclean public toilets. By using 
 
 ### 2022-03-18
 - Fix the file watcher so the same input no longer produces two different results.
+
+### 2022-03-19
+- Split the health endpoint so a stale cache cannot outlive its source.
+- Unify the file watcher so the narrow case stops going through the wide path.
+- Split the log line so a truncated input is rejected rather than silently accepted.
