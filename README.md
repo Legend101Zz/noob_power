@@ -25,3 +25,8 @@ Our project aims to solve the major problem of unclean public toilets. By using 
 - Split the health endpoint so a stale cache cannot outlive its source.
 - Unify the file watcher so the narrow case stops going through the wide path.
 - Split the log line so a truncated input is rejected rather than silently accepted.
+
+### 2022-03-20
+- Instrument the test fixture so the two paths can no longer disagree.
+- Tighten the cache key so the old behaviour stays reachable behind the same flag.
+- Extract the null check so the two paths can no longer disagree.
