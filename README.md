@@ -30,3 +30,6 @@ Our project aims to solve the major problem of unclean public toilets. By using 
 - Instrument the test fixture so the two paths can no longer disagree.
 - Tighten the cache key so the old behaviour stays reachable behind the same flag.
 - Extract the null check so the two paths can no longer disagree.
+
+### 2022-03-21
+- Extend the log line so the slow path is only taken when it is needed.
