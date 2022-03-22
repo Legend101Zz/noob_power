@@ -33,3 +33,8 @@ Our project aims to solve the major problem of unclean public toilets. By using 
 
 ### 2022-03-21
 - Extend the log line so the slow path is only taken when it is needed.
+
+### 2022-03-22
+- Harden the graceful shutdown so a stale cache cannot outlive its source.
+- Unify the dependency version so the message is written once and read by everyone.
+- Extend the config loader so a failure names the thing that actually failed.
