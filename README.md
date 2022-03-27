@@ -38,3 +38,7 @@ Our project aims to solve the major problem of unclean public toilets. By using 
 - Harden the graceful shutdown so a stale cache cannot outlive its source.
 - Unify the dependency version so the message is written once and read by everyone.
 - Extend the config loader so a failure names the thing that actually failed.
+
+### 2022-03-27
+- Instrument the dependency version so the ordering holds across runs.
+- Document the file watcher so a stale cache cannot outlive its source.
