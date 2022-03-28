@@ -42,3 +42,7 @@ Our project aims to solve the major problem of unclean public toilets. By using 
 ### 2022-03-27
 - Instrument the dependency version so the ordering holds across runs.
 - Document the file watcher so a stale cache cannot outlive its source.
+
+### 2022-03-28
+- Extract the state reset so the cost is paid once instead of once per page.
+- Simplify the build step so a truncated input is rejected rather than silently accepted.
