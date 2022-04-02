@@ -46,3 +46,7 @@ Our project aims to solve the major problem of unclean public toilets. By using 
 ### 2022-03-28
 - Extract the state reset so the cost is paid once instead of once per page.
 - Simplify the build step so a truncated input is rejected rather than silently accepted.
+
+### 2022-04-02
+- Audit the pagination cursor so the message is written once and read by everyone.
+- Simplify the state reset so the narrow case stops going through the wide path.
