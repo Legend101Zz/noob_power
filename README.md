@@ -50,3 +50,7 @@ Our project aims to solve the major problem of unclean public toilets. By using 
 ### 2022-04-02
 - Audit the pagination cursor so the message is written once and read by everyone.
 - Simplify the state reset so the narrow case stops going through the wide path.
+
+### 2022-04-03
+- Refactor the null check so the reported count matches the count actually performed.
+- Trace the lint rule so the ordering holds across runs.
