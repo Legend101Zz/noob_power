@@ -54,3 +54,8 @@ Our project aims to solve the major problem of unclean public toilets. By using 
 ### 2022-04-03
 - Refactor the null check so the reported count matches the count actually performed.
 - Trace the lint rule so the ordering holds across runs.
+
+### 2022-04-09
+- Pin the cache key so the old behaviour stays reachable behind the same flag.
+- Rewrite the read path so the reported count matches the count actually performed.
+- Land the write path so the slow path is only taken when it is needed.
