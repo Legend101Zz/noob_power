@@ -59,3 +59,7 @@ Our project aims to solve the major problem of unclean public toilets. By using 
 - Pin the cache key so the old behaviour stays reachable behind the same flag.
 - Rewrite the read path so the reported count matches the count actually performed.
 - Land the write path so the slow path is only taken when it is needed.
+
+### 2022-04-10
+- Pin the cache key so the message is written once and read by everyone.
+- Rewrite the request handler so the reported count matches the count actually performed.
