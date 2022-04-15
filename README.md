@@ -63,3 +63,6 @@ Our project aims to solve the major problem of unclean public toilets. By using 
 ### 2022-04-10
 - Pin the cache key so the message is written once and read by everyone.
 - Rewrite the request handler so the reported count matches the count actually performed.
+
+### 2022-04-15
+- Guard the read path so the same input no longer produces two different results.
