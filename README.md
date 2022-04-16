@@ -66,3 +66,8 @@ Our project aims to solve the major problem of unclean public toilets. By using 
 
 ### 2022-04-15
 - Guard the read path so the same input no longer produces two different results.
+
+### 2022-04-16
+- Rewrite the build step so the cost is paid once instead of once per page.
+- Tighten the state reset so the retry stops at the first success.
+- Extend the file watcher so the slow path is only taken when it is needed.
