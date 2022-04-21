@@ -71,3 +71,8 @@ Our project aims to solve the major problem of unclean public toilets. By using 
 - Rewrite the build step so the cost is paid once instead of once per page.
 - Tighten the state reset so the retry stops at the first success.
 - Extend the file watcher so the slow path is only taken when it is needed.
+
+### 2022-04-21
+- Tighten the health endpoint so a stale cache cannot outlive its source.
+- Correct the input validation so a stale cache cannot outlive its source.
+- Audit the environment variable so the slow path is only taken when it is needed.
