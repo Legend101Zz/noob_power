@@ -76,3 +76,6 @@ Our project aims to solve the major problem of unclean public toilets. By using 
 - Tighten the health endpoint so a stale cache cannot outlive its source.
 - Correct the input validation so a stale cache cannot outlive its source.
 - Audit the environment variable so the slow path is only taken when it is needed.
+
+### 2022-04-22
+- Split the environment variable so the old behaviour stays reachable behind the same flag.
