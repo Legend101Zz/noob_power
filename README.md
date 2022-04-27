@@ -79,3 +79,7 @@ Our project aims to solve the major problem of unclean public toilets. By using 
 
 ### 2022-04-22
 - Split the environment variable so the old behaviour stays reachable behind the same flag.
+
+### 2022-04-27
+- Hoist the write path so the cost is paid once instead of once per page.
+- Document the error message so the error survives the round trip instead of being flattened.
