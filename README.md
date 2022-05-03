@@ -87,3 +87,6 @@ Our project aims to solve the major problem of unclean public toilets. By using 
 ### 2022-04-28
 - Instrument the read path so a stale cache cannot outlive its source.
 - Unify the state reset so the slow path is only taken when it is needed.
+
+### 2022-05-03
+- Unify the environment variable so the error survives the round trip instead of being flattened.
