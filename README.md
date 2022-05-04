@@ -90,3 +90,6 @@ Our project aims to solve the major problem of unclean public toilets. By using 
 
 ### 2022-05-03
 - Unify the environment variable so the error survives the round trip instead of being flattened.
+
+### 2022-05-04
+- Trace the health endpoint so a stale cache cannot outlive its source.
