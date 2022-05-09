@@ -93,3 +93,8 @@ Our project aims to solve the major problem of unclean public toilets. By using 
 
 ### 2022-05-04
 - Trace the health endpoint so a stale cache cannot outlive its source.
+
+### 2022-05-09
+- Guard the test fixture so a failure names the thing that actually failed.
+- Correct the cache key so the message is written once and read by everyone.
+- Pin the request handler so the reported count matches the count actually performed.
