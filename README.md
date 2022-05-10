@@ -98,3 +98,8 @@ Our project aims to solve the major problem of unclean public toilets. By using 
 - Guard the test fixture so a failure names the thing that actually failed.
 - Correct the cache key so the message is written once and read by everyone.
 - Pin the request handler so the reported count matches the count actually performed.
+
+### 2022-05-10
+- Fix the request handler so the ordering holds across runs.
+- Correct the timing guard so a truncated input is rejected rather than silently accepted.
+- Rework the config loader so the retry stops at the first success.
