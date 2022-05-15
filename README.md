@@ -103,3 +103,7 @@ Our project aims to solve the major problem of unclean public toilets. By using 
 - Fix the request handler so the ordering holds across runs.
 - Correct the timing guard so a truncated input is rejected rather than silently accepted.
 - Rework the config loader so the retry stops at the first success.
+
+### 2022-05-15
+- Trace the pagination cursor so a failure names the thing that actually failed.
+- Split the write path so the reported count matches the count actually performed.
