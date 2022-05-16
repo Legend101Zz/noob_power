@@ -107,3 +107,7 @@ Our project aims to solve the major problem of unclean public toilets. By using 
 ### 2022-05-15
 - Trace the pagination cursor so a failure names the thing that actually failed.
 - Split the write path so the reported count matches the count actually performed.
+
+### 2022-05-16
+- Document the pagination cursor so the old behaviour stays reachable behind the same flag.
+- Rewrite the retry ladder so a stale cache cannot outlive its source.
