@@ -111,3 +111,6 @@ Our project aims to solve the major problem of unclean public toilets. By using 
 ### 2022-05-16
 - Document the pagination cursor so the old behaviour stays reachable behind the same flag.
 - Rewrite the retry ladder so a stale cache cannot outlive its source.
+
+### 2022-05-21
+- Extend the health endpoint so the same input no longer produces two different results.
