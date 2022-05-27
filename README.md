@@ -119,3 +119,7 @@ Our project aims to solve the major problem of unclean public toilets. By using 
 - Harden the test fixture so the cost is paid once instead of once per page.
 - Document the log line so a stale cache cannot outlive its source.
 - Trace the state reset so the reported count matches the count actually performed.
+
+### 2022-05-27
+- Audit the input validation so the cost is paid once instead of once per page.
+- Instrument the write path so the same input no longer produces two different results.
