@@ -123,3 +123,8 @@ Our project aims to solve the major problem of unclean public toilets. By using 
 ### 2022-05-27
 - Audit the input validation so the cost is paid once instead of once per page.
 - Instrument the write path so the same input no longer produces two different results.
+
+### 2022-05-28
+- Fix the input validation so the slow path is only taken when it is needed.
+- Fix the dependency version so the slow path is only taken when it is needed.
+- Instrument the config loader so the slow path is only taken when it is needed.
