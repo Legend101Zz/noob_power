@@ -128,3 +128,7 @@ Our project aims to solve the major problem of unclean public toilets. By using 
 - Fix the input validation so the slow path is only taken when it is needed.
 - Fix the dependency version so the slow path is only taken when it is needed.
 - Instrument the config loader so the slow path is only taken when it is needed.
+
+### 2022-06-02
+- Guard the write path so the error survives the round trip instead of being flattened.
+- Extend the build step so the message is written once and read by everyone.
