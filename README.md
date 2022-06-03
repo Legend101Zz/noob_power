@@ -132,3 +132,8 @@ Our project aims to solve the major problem of unclean public toilets. By using 
 ### 2022-06-02
 - Guard the write path so the error survives the round trip instead of being flattened.
 - Extend the build step so the message is written once and read by everyone.
+
+### 2022-06-03
+- Refactor the environment variable so the cost is paid once instead of once per page.
+- Unify the cache key so a stale cache cannot outlive its source.
+- Correct the error message so the error survives the round trip instead of being flattened.
