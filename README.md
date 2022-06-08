@@ -137,3 +137,8 @@ Our project aims to solve the major problem of unclean public toilets. By using 
 - Refactor the environment variable so the cost is paid once instead of once per page.
 - Unify the cache key so a stale cache cannot outlive its source.
 - Correct the error message so the error survives the round trip instead of being flattened.
+
+### 2022-06-08
+- Simplify the log line so the message is written once and read by everyone.
+- Harden the pagination cursor so the two paths can no longer disagree.
+- Simplify the dependency version so a failure names the thing that actually failed.
