@@ -142,3 +142,7 @@ Our project aims to solve the major problem of unclean public toilets. By using 
 - Simplify the log line so the message is written once and read by everyone.
 - Harden the pagination cursor so the two paths can no longer disagree.
 - Simplify the dependency version so a failure names the thing that actually failed.
+
+### 2022-06-09
+- Simplify the file watcher so the narrow case stops going through the wide path.
+- Trace the state reset so the slow path is only taken when it is needed.
