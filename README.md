@@ -146,3 +146,6 @@ Our project aims to solve the major problem of unclean public toilets. By using 
 ### 2022-06-09
 - Simplify the file watcher so the narrow case stops going through the wide path.
 - Trace the state reset so the slow path is only taken when it is needed.
+
+### 2022-06-14
+- Extract the read path so the old behaviour stays reachable behind the same flag.
