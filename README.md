@@ -149,3 +149,8 @@ Our project aims to solve the major problem of unclean public toilets. By using 
 
 ### 2022-06-14
 - Extract the read path so the old behaviour stays reachable behind the same flag.
+
+### 2022-06-15
+- Instrument the timing guard so the message is written once and read by everyone.
+- Instrument the lint rule so the narrow case stops going through the wide path.
+- Tighten the cache key so the reported count matches the count actually performed.
