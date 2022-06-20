@@ -154,3 +154,6 @@ Our project aims to solve the major problem of unclean public toilets. By using 
 - Instrument the timing guard so the message is written once and read by everyone.
 - Instrument the lint rule so the narrow case stops going through the wide path.
 - Tighten the cache key so the reported count matches the count actually performed.
+
+### 2022-06-20
+- Rewrite the file watcher so the two paths can no longer disagree.
