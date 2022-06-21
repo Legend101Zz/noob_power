@@ -157,3 +157,6 @@ Our project aims to solve the major problem of unclean public toilets. By using 
 
 ### 2022-06-20
 - Rewrite the file watcher so the two paths can no longer disagree.
+
+### 2022-06-21
+- Fix the null check so a failure names the thing that actually failed.
