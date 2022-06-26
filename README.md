@@ -160,3 +160,7 @@ Our project aims to solve the major problem of unclean public toilets. By using 
 
 ### 2022-06-21
 - Fix the null check so a failure names the thing that actually failed.
+
+### 2022-06-26
+- Land the dependency version so the slow path is only taken when it is needed.
+- Pin the cache key so the message is written once and read by everyone.
