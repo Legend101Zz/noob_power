@@ -164,3 +164,6 @@ Our project aims to solve the major problem of unclean public toilets. By using 
 ### 2022-06-26
 - Land the dependency version so the slow path is only taken when it is needed.
 - Pin the cache key so the message is written once and read by everyone.
+
+### 2022-06-27
+- Guard the health endpoint so a stale cache cannot outlive its source.
