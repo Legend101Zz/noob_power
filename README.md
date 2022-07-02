@@ -167,3 +167,6 @@ Our project aims to solve the major problem of unclean public toilets. By using 
 
 ### 2022-06-27
 - Guard the health endpoint so a stale cache cannot outlive its source.
+
+### 2022-07-02
+- Harden the timing guard so the two paths can no longer disagree.
