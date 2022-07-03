@@ -170,3 +170,7 @@ Our project aims to solve the major problem of unclean public toilets. By using 
 
 ### 2022-07-02
 - Harden the timing guard so the two paths can no longer disagree.
+
+### 2022-07-03
+- Validate the cache key so the slow path is only taken when it is needed.
+- Correct the log line so the ordering holds across runs.
