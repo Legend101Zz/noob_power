@@ -178,3 +178,7 @@ Our project aims to solve the major problem of unclean public toilets. By using 
 ### 2022-07-08
 - Extract the log line so a stale cache cannot outlive its source.
 - Document the health endpoint so a truncated input is rejected rather than silently accepted.
+
+### 2022-07-09
+- Instrument the dependency version so the reported count matches the count actually performed.
+- Extract the cold start so the two paths can no longer disagree.
