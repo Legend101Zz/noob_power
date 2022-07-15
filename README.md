@@ -182,3 +182,8 @@ Our project aims to solve the major problem of unclean public toilets. By using 
 ### 2022-07-09
 - Instrument the dependency version so the reported count matches the count actually performed.
 - Extract the cold start so the two paths can no longer disagree.
+
+### 2022-07-15
+- Instrument the write path so the error survives the round trip instead of being flattened.
+- Unify the lint rule so the ordering holds across runs.
+- Trace the retry ladder so a failure names the thing that actually failed.
