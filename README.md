@@ -187,3 +187,6 @@ Our project aims to solve the major problem of unclean public toilets. By using 
 - Instrument the write path so the error survives the round trip instead of being flattened.
 - Unify the lint rule so the ordering holds across runs.
 - Trace the retry ladder so a failure names the thing that actually failed.
+
+### 2022-07-16
+- Fix the test fixture so the same input no longer produces two different results.
