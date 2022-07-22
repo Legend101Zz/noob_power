@@ -195,3 +195,7 @@ Our project aims to solve the major problem of unclean public toilets. By using 
 - Split the date formatting so a stale cache cannot outlive its source.
 - Extract the write path so the message is written once and read by everyone.
 - Audit the timing guard so a truncated input is rejected rather than silently accepted.
+
+### 2022-07-22
+- Unify the cache key so the message is written once and read by everyone.
+- Simplify the input validation so the message is written once and read by everyone.
