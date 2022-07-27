@@ -199,3 +199,6 @@ Our project aims to solve the major problem of unclean public toilets. By using 
 ### 2022-07-22
 - Unify the cache key so the message is written once and read by everyone.
 - Simplify the input validation so the message is written once and read by everyone.
+
+### 2022-07-27
+- Split the test fixture so the slow path is only taken when it is needed.
