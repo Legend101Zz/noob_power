@@ -202,3 +202,8 @@ Our project aims to solve the major problem of unclean public toilets. By using 
 
 ### 2022-07-27
 - Split the test fixture so the slow path is only taken when it is needed.
+
+### 2022-07-28
+- Land the graceful shutdown so a truncated input is rejected rather than silently accepted.
+- Fix the dependency version so a failure names the thing that actually failed.
+- Trace the request handler so the two paths can no longer disagree.
