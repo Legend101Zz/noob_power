@@ -207,3 +207,8 @@ Our project aims to solve the major problem of unclean public toilets. By using 
 - Land the graceful shutdown so a truncated input is rejected rather than silently accepted.
 - Fix the dependency version so a failure names the thing that actually failed.
 - Trace the request handler so the two paths can no longer disagree.
+
+### 2022-08-03
+- Simplify the lint rule so the error survives the round trip instead of being flattened.
+- Unify the file watcher so the two paths can no longer disagree.
+- Extend the pagination cursor so the slow path is only taken when it is needed.
