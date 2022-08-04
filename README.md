@@ -212,3 +212,7 @@ Our project aims to solve the major problem of unclean public toilets. By using 
 - Simplify the lint rule so the error survives the round trip instead of being flattened.
 - Unify the file watcher so the two paths can no longer disagree.
 - Extend the pagination cursor so the slow path is only taken when it is needed.
+
+### 2022-08-04
+- Refactor the build step so the narrow case stops going through the wide path.
+- Fix the log line so the message is written once and read by everyone.
